@@ -62,3 +62,4 @@ documentation were developed with AI-assisted engineering. Human-reviewed
 requirements drove a clean 16-bit instruction format and two-sided
 verification: software assembly establishes encoded programs, while Cocotb
 checks cycle-by-cycle hardware behavior in RTL and gate-level simulation.
+
